@@ -1,0 +1,11 @@
+# Reflection – Assignment 14
+
+In Module 14, I focused on implementing the complete BREAD (Browse, Read, Edit, Add, and Delete) functionality for the calculator application. This assignment helped me bring together the concepts and functionality from previous modules and better understand how the front end, back end, database, and authentication system work together in a full-stack application.
+
+One of the most valuable parts of this assignment was understanding how the BREAD endpoints interact with the database. I implemented endpoints using GET, POST, PUT, and DELETE methods to allow users to browse, retrieve, create, update, and delete their calculations. I also gained a better understanding of how FastAPI routes, SQLAlchemy models, Pydantic schemas, and the Calculation Factory work together to process user requests, perform calculations, and store results in PostgreSQL.
+
+Another important aspect of this assignment was integrating the front end with the back end. By working with HTML, JavaScript, and Jinja templates, I learned how user actions on the dashboard trigger API requests and how the front end displays responses from the back end. I also developed a better understanding of client-side validation and server-side validation. Client-side validation improves the user experience by identifying invalid inputs before submitting a request, while server-side validation is necessary to ensure data integrity and application security.
+
+Another important aspect of this assignment was implementing JWT authentication. I learned how to create and verify JWT tokens, store them in localStorage, and use them to secure API endpoints. It is critical part for user authentication and authorization, ensuring that users only have access to their own calculations and cannot get into other users' data.
+
+Compare the previous module, this module added dashboard functionality, allowing users to view, edit, and delete their calculations. Module 14 helped me see how the individual components developed throughout this course can be integrated into a complete and functional application. As someone who is relatively new to software development, I now have a better understanding of the full software development lifecycle, from implementing backend logic and designing user interfaces to testing, security, and deployment. 
